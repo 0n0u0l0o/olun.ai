@@ -12,5 +12,6 @@
 - [`pesquisa-temas-relacionados-2026-11-05.md`](pesquisa-temas-relacionados-2026-11-05.md) — atualização sobre conhecimento ecológico, animais, rios, Amazônia, adaptação climática e decisão coletiva.
 - [`pesquisa-temas-relacionados-2026-11-12.md`](pesquisa-temas-relacionados-2026-11-12.md) — atualização sobre aprendizagem tecnológica, megafauna, litoral, parentesco e mobilidade residencial.
 - [`pesquisa-temas-relacionados-2026-11-19.md`](pesquisa-temas-relacionados-2026-11-19.md) — atualização sobre partilha, prestígio, adolescência, mediação de conflitos e tecnologias aquáticas.
+- [`pesquisa-temas-relacionados-2026-11-26.md`](pesquisa-temas-relacionados-2026-11-26.md) — atualização sobre cuidado de feridos, morte, memória, pigmentos, adornos, fogo e abrigos.
 
 As referências externas não alteram automaticamente o cânone. Inferências narrativas derivadas delas devem permanecer identificadas como propostas ou experimentos até aprovação do autor.
