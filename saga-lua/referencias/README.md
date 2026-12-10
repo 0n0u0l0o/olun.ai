@@ -14,5 +14,6 @@
 - [`pesquisa-temas-relacionados-2026-11-19.md`](pesquisa-temas-relacionados-2026-11-19.md) — atualização sobre partilha, prestígio, adolescência, mediação de conflitos e tecnologias aquáticas.
 - [`pesquisa-temas-relacionados-2026-11-26.md`](pesquisa-temas-relacionados-2026-11-26.md) — atualização sobre cuidado de feridos, morte, memória, pigmentos, adornos, fogo e abrigos.
 - [`pesquisa-temas-relacionados-2026-12-03.md`](pesquisa-temas-relacionados-2026-12-03.md) — atualização sobre tecnologias perecíveis, vestuário, armas, frio e viés do registro arqueológico.
+- [`pesquisa-temas-relacionados-2026-12-10.md`](pesquisa-temas-relacionados-2026-12-10.md) — atualização sobre canídeos, memória rupestre, marcação da paisagem, pesca com redes e tecnologias sociais.
 
 As referências externas não alteram automaticamente o cânone. Inferências narrativas derivadas delas devem permanecer identificadas como propostas ou experimentos até aprovação do autor.
