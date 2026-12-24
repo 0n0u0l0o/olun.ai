@@ -16,5 +16,6 @@
 - [`pesquisa-temas-relacionados-2026-12-03.md`](pesquisa-temas-relacionados-2026-12-03.md) — atualização sobre tecnologias perecíveis, vestuário, armas, frio e viés do registro arqueológico.
 - [`pesquisa-temas-relacionados-2026-12-10.md`](pesquisa-temas-relacionados-2026-12-10.md) — atualização sobre canídeos, memória rupestre, marcação da paisagem, pesca com redes e tecnologias sociais.
 - [`pesquisa-temas-relacionados-2026-12-17.md`](pesquisa-temas-relacionados-2026-12-17.md) — atualização sobre altitude, fogo controlado, armazenamento, mobilidade e travessias marítimas.
+- [`pesquisa-temas-relacionados-2026-12-24.md`](pesquisa-temas-relacionados-2026-12-24.md) — atualização sobre clima sul-americano, diversidade alimentar, tecnologias perecíveis e ornamentos simbólicos.
 
 As referências externas não alteram automaticamente o cânone. Inferências narrativas derivadas delas devem permanecer identificadas como propostas ou experimentos até aprovação do autor.
